@@ -1,0 +1,45 @@
+﻿  Source.cpp
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(17,26): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(18,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(21,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(22,30): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(35,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(36,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(15,43): warning C4244: 'return': conversion from 'const __int64' to 'long', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(7,45): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(8,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(15,88): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPrv.h(7,45): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPrv.h(8,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPrv.h(15,88): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPrv.h(25,63): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Source.cpp(100,25): warning C4309: 'argument': truncation of constant value
+  Lab_5.1H.vcxproj -> C:\Users\AdminP\Desktop\ООП\Lab_5.1H\x64\Debug\Lab_5.1H.exe

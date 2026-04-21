@@ -1,0 +1,84 @@
+﻿  UnitTest1.cpp
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(17,26): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(18,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(21,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(22,30): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(35,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(36,27): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.h(15,43): warning C4244: 'return': conversion from 'const __int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(6,46): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(11,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(34,35): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(40,48): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(71,34): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(72,119): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(78,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\Fraction.cpp(89,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(7,45): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(8,38): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.h(15,88): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(12,40): warning C4244: 'argument': conversion from '__int64' to 'unsigned short', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(12,30): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(20,41): warning C4244: 'argument': conversion from '__int64' to 'unsigned short', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(20,31): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(28,41): warning C4244: 'argument': conversion from '__int64' to 'unsigned short', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(28,31): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(31,77): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(37,40): warning C4244: 'argument': conversion from '__int64' to 'unsigned short', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\AdminP\Desktop\ООП\Lab_5.1H\Lab_5.1H\CalculatorPub.cpp(37,30): warning C4244: 'argument': conversion from '__int64' to 'long', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\AdminP\Desktop\ООП\Lab_5.1H\x64\Debug\UnitTest1.lib and object C:\Users\AdminP\Desktop\ООП\Lab_5.1H\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\AdminP\Desktop\ООП\Lab_5.1H\x64\Debug\UnitTest1.dll
